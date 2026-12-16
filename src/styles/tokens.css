@@ -1,0 +1,46 @@
+﻿:root {
+  --bg: #ffe14d;
+  --ink: #1b1a3a;
+  --card: #fffdf0;
+  --shadow: #1b1a3a;
+  --a: #3a2bff;
+  --a-ink: #ffffff;
+  --b: #ff3b6b;
+  --b-ink: #ffffff;
+
+  --border: 4px solid var(--ink);
+  --radius-card: 28px;
+  --shadow-card: 8px 8px 0 var(--shadow);
+
+  --font-display: "Bagel Fat One", "Arial Black", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #231f5c;
+    --ink: #fff3b0;
+    --card: #2e2a78;
+    --shadow: #0d0b2b;
+    --a: #ffe14d;
+    --a-ink: #1b1a3a;
+    --b: #ff6b8e;
+    --b-ink: #1b1a3a;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #231f5c;
+  --ink: #fff3b0;
+  --card: #2e2a78;
+  --shadow: #0d0b2b;
+  --a: #ffe14d;
+  --a-ink: #1b1a3a;
+  --b: #ff6b8e;
+  --b-ink: #1b1a3a;
+}

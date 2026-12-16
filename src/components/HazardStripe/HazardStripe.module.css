@@ -1,0 +1,12 @@
+﻿.stripe {
+  width: min(100%, 36rem);
+  height: 1.1rem;
+  border: var(--border);
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--ink) 0 14px,
+    var(--bg) 14px 28px
+  );
+  flex-shrink: 0;
+}
